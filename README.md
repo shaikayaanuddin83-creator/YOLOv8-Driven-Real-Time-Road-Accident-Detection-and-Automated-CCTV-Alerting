@@ -1,0 +1,2 @@
+# YOLOv8-Driven-Real-Time-Road-Accident-Detection-and-Automated-CCTV-Alerting
+YOLO-Based Real-Time Accident Detection and Severity Analysis with Automated CCTV Alert System is a Python, YOLOv8, and OpenCV platform that detects road accidents automatically from live or uploaded CCTV footage. To avoid false alarms from congested traffic, it applies duplicate-box removal, road-depth alignment, merged-vehicle tracking
