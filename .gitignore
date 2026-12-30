@@ -1,0 +1,22 @@
+# Python bytecode & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Runtime SQLite database & forensic evidence outputs
+database/*.db
+database/*.sqlite*
+evidence/snapshots/*
+evidence/clips/*
+!evidence/snapshots/.gitkeep
+!evidence/clips/.gitkeep
+
+# Training runs & temporary scratch files
+runs/
+*.log
+scratch_*.jpg
+.DS_Store
+Thumbs.db
